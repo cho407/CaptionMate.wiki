@@ -1,1 +1,1 @@
-* [Recording access trouble](Troubleshooting.md/Recording_access_troulble.md)
+* [Recording access trouble](Troubleshooting.md/Recording_access_trouble.md)
