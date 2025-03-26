@@ -1,7 +1,6 @@
 # Table of Contents
 
 * [Home](Home.md)
-* [Project Overview](Project_Overview.md)
 * [Release Notes](Release_Notes.md)
 * [Sprint Retrospectives](Sprint_Retrospectives.md)
   * [Sprint 1](Sprint_Retrospectives/Sprint_1.md)
