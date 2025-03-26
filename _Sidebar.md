@@ -11,3 +11,4 @@
   * [WhisperKit API](Technical_Documentation/WhisperKit.md)
 * [Troubleshooting](Troubleshooting.md)
 * [Branch Strategy](Branch_Strategy.md)
+* [Third Party Notices](Third_Party_Notices.md)
