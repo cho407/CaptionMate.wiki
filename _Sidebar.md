@@ -1,6 +1,6 @@
 # Table of Contents
 
-* [Home](Home.md)
+* [Home](Home)
 * [Release Notes](Release_Notes.md)
 * [Sprint Retrospectives](Sprint_Retrospectives.md)
   * [Sprint 1](Sprint_Retrospectives/Sprint_1.md)
