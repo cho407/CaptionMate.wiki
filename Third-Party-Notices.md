@@ -9,7 +9,7 @@ The following component are licensed under the MIT license reproduced below.
 - Copyright Notice: Copyright (c) 2022 OpenAI
 - Download Site: https://github.com/openai/whisper
 
-### 1.  WhisperKit
+### 2.  WhisperKit
 - License: MIT License
 - Copyright Notice: Copyright (c) 2024 argmax, inc.
 - Download Site: https://github.com/argmaxinc/WhisperKit
