@@ -1,1 +1,0 @@
-* [Recording access trouble](Recording-access-trouble)
