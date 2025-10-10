@@ -49,3 +49,8 @@ Git 브랜치 정책, PR 프로세스, 릴리즈 관리 전략 등에 관한 정
 
 이 프로젝트는 여러 서드파티 라이브러리와 도구를 사용합니다.  
 자세한 서드파티 라이선스 정보는 [Third-Party Notices](Third-Party-Notices) 페이지를 참고하세요.
+
+## ⚙️ Privacy Policy
+
+이 프로젝트는 여러 서드파티 라이브러리와 도구를 사용합니다.  
+자세한 서드파티 라이선스 정보는 [Privacy Policy](Privacy-Policy) 페이지를 참고하세요.
