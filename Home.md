@@ -1,36 +1,84 @@
-Welcome to the WhisperCaptionPro wiki!
+# Welcome to WhisperCaptionPro Wiki! 🎬
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-macOS%2015.0+-blue.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/Swift-5.0-orange.svg" alt="Swift">
+  <img src="https://img.shields.io/badge/License-Apache%202.0-green.svg" alt="License">
+</p>
 
 ---
 
 ## 📊 Project Overview
 
-**WhisperCaptionPro**은 최신 Xcode, Swift, SwiftUI 환경에서 개발되었습니다.  
-주요 기능은 다음과 같습니다:  
-- **STT(Speech to text):** 음성파일을 텍스트로 전사하는 기능
+**WhisperCaptionPro** is a professional macOS application for automatic subtitle generation, built with the latest Xcode, Swift, and SwiftUI technologies.
 
+### ✨ Key Features
 
-시스템 아키텍처:  
-- **Client:** macOS APP (SwiftUI 기반)  
-- **Architecture:** MVVM  
-- **기술 스택:** Swift, SwiftUI, Core ML, WhisperKit, 기타
+- 🎙️ **Speech-to-Text (STT)**: Convert audio/video files to accurate text transcriptions
+- 📝 **Multiple Subtitle Formats**: Export to SRT, WebVTT, JSON, and Final Cut Pro XML
+- 🎬 **Professional Video Workflow**: Seamless integration with Final Cut Pro
+- 🌐 **Multi-Language Support**: English and Korean interface
+- 🎨 **Theme Customization**: Light, Dark, and Auto modes
+- ⚡ **On-Device Processing**: All transcription happens locally for maximum privacy
+- 🔧 **Advanced Options**: Fine-tune transcription quality with detailed settings
 
+### 🏗️ System Architecture
 
-## 📝 Release Notes
+- **Platform:** macOS 15.0+
+- **Architecture:** MVVM (Model-View-ViewModel)
+- **UI Framework:** SwiftUI
+- **ML Framework:** Core ML
+- **Speech Recognition:** WhisperKit (OpenAI Whisper)
 
-프로젝트의 각 릴리즈 버전 업데이트 내역 및 변경 사항을 확인할 수 있습니다.  
-자세한 내용은 [Release Notes](Release-Notes) 페이지를 참고하세요.
+### 🛠️ Technology Stack
 
-## 🛠 Technical Documentation
+- **Language:** Swift 5.0
+- **UI:** SwiftUI
+- **Machine Learning:** Core ML, WhisperKit
+- **Audio Processing:** AVFoundation
+- **File Management:** FileManager, UniformTypeIdentifiers
 
-개발 관련 상세 API 명세, 기술 분석 보고서, 설계 문서 등을 확인할 수 있습니다.  
-자세한 내용은 [Technical Documentation](Technical-Documentation) 페이지를 참고하세요.
+---
 
-## ⚙️ Third-Party Notices
+## 📚 Documentation
 
-이 프로젝트는 여러 서드파티 라이브러리와 도구를 사용합니다.  
-자세한 서드파티 라이선스 정보는 [Third-Party Notices](Third-Party-Notices) 페이지를 참고하세요.
+### 📝 [Release Notes](Release-Notes)
+View detailed release history, version updates, and changelog for each version.
 
-## ⚙️ Privacy Policy
+### 🔧 [Technical Documentation](Technical-Documentation)
+Explore API specifications, technical analysis reports, and design documents.
 
-이 프로젝트는 여러 서드파티 라이브러리와 도구를 사용합니다.  
-자세한 서드파티 라이선스 정보는 [Privacy Policy](Privacy-Policy) 페이지를 참고하세요.
+### 📋 [Terms of Service](Terms-of-Service)
+Read the terms and conditions for using WhisperCaptionPro.
+
+### 🔒 [Privacy Policy](Privacy-Policy)
+Learn how we protect your privacy and handle your data.
+
+---
+
+## 🚀 Getting Started
+
+1. **Download** WhisperCaptionPro from the Mac App Store
+2. **Launch** the app and download your preferred AI model
+3. **Import** your audio or video file
+4. **Transcribe** with a single click
+5. **Export** subtitles in your desired format
+
+---
+
+## 🤝 Support & Contact
+
+- **Email:** parfume407@gmail.com
+- **GitHub:** [WhisperCaptionPro Repository](https://github.com/yourusername/WhisperCaptionPro)
+- **Issues:** Report bugs or request features on GitHub
+
+---
+
+## 📄 License
+
+WhisperCaptionPro is licensed under the Apache License 2.0.  
+See the [License](https://github.com/yourusername/WhisperCaptionPro/blob/main/LICENSE) for details.
+
+---
+
+**Copyright © 2025 Harrison Cho. All rights reserved.**
