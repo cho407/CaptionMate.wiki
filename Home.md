@@ -69,7 +69,7 @@ Learn how we protect your privacy and handle your data.
 ## 🤝 Support & Contact
 
 - **Email:** parfume407@gmail.com
-- **GitHub:** [WhisperCaptionPro Repository](https://github.com/yourusername/WhisperCaptionPro)
+- **GitHub:** [WhisperCaptionPro Repository](https://github.com/cho407/WhisperCaptionPro)
 - **Issues:** Report bugs or request features on GitHub
 
 ---
@@ -77,7 +77,7 @@ Learn how we protect your privacy and handle your data.
 ## 📄 License
 
 WhisperCaptionPro is licensed under the Apache License 2.0.  
-See the [License](https://github.com/yourusername/WhisperCaptionPro/blob/main/LICENSE) for details.
+See the [License](https://github.com/cho407/WhisperCaptionPro/blob/main/LICENSE) for details.
 
 ---
 
