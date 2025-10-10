@@ -75,17 +75,6 @@
 - **Memory**: 8GB RAM minimum (16GB recommended for large models)
 - **Storage**: 500MB - 3GB (depending on model size)
 
-### 🐛 Known Issues
-
-None at this time.
-
-### 🔜 Coming Soon
-
-- Additional language support
-- Batch processing
-- Real-time transcription improvements
-- Custom model support
-
 ---
 
 **Thank you for using WhisperCaptionPro!**
