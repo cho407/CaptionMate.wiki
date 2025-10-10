@@ -12,3 +12,4 @@
 * [Troubleshooting](Troubleshooting)
 * [Branch Strategy](Branch_Strategy)
 * [Third Party Notices](Third-Party-Notices)
+* [Privacy Policy](Privacy-Policy)
