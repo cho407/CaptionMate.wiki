@@ -1295,7 +1295,3 @@ struct TranscriptionState {
 - [Terms of Service](Terms-of-Service)
 - [Whisper Documentation](https://github.com/openai/whisper)
 - [WhisperKit Documentation](https://github.com/argmaxinc/WhisperKit)
-
----
-
-**Copyright © 2025 Harrison Cho. All rights reserved.**
