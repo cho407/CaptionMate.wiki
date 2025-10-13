@@ -1,5 +1,5 @@
 # Third Party Notices
-The Following sets forth attribution notices for third party software that may be contained in portions of this WhisperCaptionPro product.
+The Following sets forth attribution notices for third party software that may be contained in portions of this CaptionMate product.
 
 ## MIT License
 The following component are licensed under the MIT license reproduced below.
