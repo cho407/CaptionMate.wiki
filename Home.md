@@ -1,4 +1,4 @@
-# Welcome to WhisperCaptionPro Wiki! 🎬
+# Welcome to CaptionMate Wiki! 🎬
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-macOS%2015.0+-blue.svg" alt="Platform">
@@ -10,7 +10,7 @@
 
 ## 📊 Project Overview
 
-**WhisperCaptionPro** is a professional macOS application for automatic subtitle generation, built with the latest Xcode, Swift, and SwiftUI technologies.
+** CaptionMate** is a professional macOS application for automatic subtitle generation, built with the latest Xcode, Swift, and SwiftUI technologies.
 
 ### ✨ Key Features
 
@@ -49,7 +49,7 @@ View detailed release history, version updates, and changelog for each version.
 Explore API specifications, technical analysis reports, and design documents.
 
 ### 📋 [Terms of Service](Terms-of-Service)
-Read the terms and conditions for using WhisperCaptionPro.
+Read the terms and conditions for using CaptionMate.
 
 ### 🔒 [Privacy Policy](Privacy-Policy)
 Learn how we protect your privacy and handle your data.
@@ -58,7 +58,7 @@ Learn how we protect your privacy and handle your data.
 
 ## 🚀 Getting Started
 
-1. **Download** WhisperCaptionPro from the Mac App Store
+1. **Download** CaptionMate from the Mac App Store
 2. **Launch** the app and download your preferred AI model
 3. **Import** your audio or video file
 4. **Transcribe** with a single click
@@ -69,15 +69,15 @@ Learn how we protect your privacy and handle your data.
 ## 🤝 Support & Contact
 
 - **Email:** parfume407@gmail.com
-- **GitHub:** [WhisperCaptionPro Repository](https://github.com/cho407/WhisperCaptionPro)
+- **GitHub:** [CaptionMate Repository](https://github.com/cho407/CaptionMate)
 - **Issues:** Report bugs or request features on GitHub
 
 ---
 
 ## 📄 License
 
-WhisperCaptionPro is licensed under the Apache License 2.0.  
-See the [License](https://github.com/cho407/WhisperCaptionPro/blob/main/LICENSE) for details.
+CaptionMate is licensed under the Apache License 2.0.  
+See the [License](https://github.com/cho407/CaptionMate/blob/main/LICENSE) for details.
 
 ---
 
