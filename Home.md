@@ -78,7 +78,3 @@ Learn how we protect your privacy and handle your data.
 
 CaptionMate is licensed under the Apache License 2.0.  
 See the [License](https://github.com/cho407/CaptionMate/blob/main/LICENSE) for details.
-
----
-
-**Copyright © 2025 Harrison Cho. All rights reserved.**
