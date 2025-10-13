@@ -126,5 +126,3 @@ We are grateful to these open-source projects and their contributors.
 
 **Last Updated:** January 1, 2025  
 **Version:** 1.0
-
-**Copyright © 2025 Harrison Cho. All rights reserved.**
