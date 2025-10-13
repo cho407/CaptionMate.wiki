@@ -4,7 +4,7 @@
 
 ### MVVM Pattern
 
-WhisperCaptionPro follows the Model-View-ViewModel (MVVM) architecture pattern for clean separation of concerns and maintainability.
+CaptionMate follows the Model-View-ViewModel (MVVM) architecture pattern for clean separation of concerns and maintainability.
 
 ```
 ┌─────────────────────────────────────────────────┐
@@ -30,9 +30,9 @@ WhisperCaptionPro follows the Model-View-ViewModel (MVVM) architecture pattern f
 ## 🗂️ Project Structure
 
 ```
-WhisperCaptionPro/
+CaptionMate/
 ├── App/
-│   └── WhisperCaptionProApp.swift          # App entry point
+│   └── CaptionMateApp.swift          # App entry point
 ├── Configuration/
 │   ├── Constants/
 │   │   └── Constants.swift                 # App constants
@@ -61,8 +61,8 @@ WhisperCaptionPro/
 │           ├── ModelManagementViews/       # Model management UI
 │           └── TranscriptionViews/         # Transcription UI
 └── Tests/
-    ├── WhisperCaptionProTests/             # Unit tests
-    └── WhisperCaptionProUITests/           # UI tests
+    ├── CaptionMateTests/             # Unit tests
+    └── CaptionMateUITests/           # UI tests
 ```
 
 ---
@@ -750,7 +750,7 @@ scripts/style.sh                 # Code style check
 
 #### Build & Test Workflow
 ```yaml
-name: WhisperCaptionPro CI
+name: CaptionMate CI
 on: [push, pull_request]
 jobs:
   build:
@@ -982,11 +982,11 @@ All languages supported by Whisper model:
 ```swift
 extension UTType {
     static var srt: UTType {
-        UTType(exportedAs: "com.WhisperCaptionPro.srtsubtitle")
+        UTType(exportedAs: "com.CaptionMate.srtsubtitle")
     }
     
     static var vtt: UTType {
-        UTType(exportedAs: "com.WhisperCaptionPro.vttsubtitle")
+        UTType(exportedAs: "com.CaptionMate.vttsubtitle")
     }
     
     static var fcpxml: UTType {
