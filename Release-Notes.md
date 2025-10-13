@@ -77,6 +77,6 @@
 
 ---
 
-**Thank you for using WhisperCaptionPro!**
+**Thank you for using CaptionMate!**
 
 For bug reports or feature requests, please contact: parfume407@gmail.com
